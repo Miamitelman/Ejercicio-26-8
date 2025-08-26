@@ -1,0 +1,44 @@
+body{
+    background-color: lightgray;
+    text-align: center;
+    color: black;
+}
+
+h1{
+    background-color: darkblue;
+    text-transform: uppercase;
+}
+
+h2{
+    background-color: blue;
+    text-transform: uppercase;
+    color: rgb(10, 10, 131); 
+}
+
+h3{
+    text-decoration: underline;
+    color:blue;
+}
+
+p{
+    background-color: lightblue;
+}
+
+#autor{
+    background-color: lightpink;
+    color:red;
+}
+
+em{
+    color: green;
+}
+
+strong{
+    color: orange;
+}
+
+#twitter{
+    background-color: rgb(77, 104, 200);
+    color: white;
+
+}
